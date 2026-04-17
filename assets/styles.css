@@ -1,0 +1,76 @@
+/* Rodrigues & Partners | Supply Intelligence — Quiet Luxury */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap");
+
+:root {
+  --rp-gold: #c9a227;
+  --rp-green: #2e8b57;
+  --rp-ink: #1a1a1a;
+  --rp-muted: #6b6b6b;
+  --rp-line: #e8e8e8;
+  --rp-surface: #fafafa;
+  --rp-card: #ffffff;
+  --rp-shadow: rgba(26, 26, 26, 0.06);
+}
+
+html, body, [class*="css"] {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  color: var(--rp-ink);
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, .rp-serif {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.block-container {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  max-width: 1200px;
+}
+
+.rp-header {
+  border-bottom: 1px solid var(--rp-line);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.rp-kpi-wrap [data-testid="stMetricValue"] {
+  font-variant-numeric: tabular-nums;
+}
+
+.rp-card {
+  background: var(--rp-card);
+  border: 1px solid var(--rp-line);
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 10px 40px var(--rp-shadow);
+}
+
+.rp-muted {
+  color: var(--rp-muted);
+  font-size: 0.9rem;
+}
+
+div[data-testid="stSidebar"] {
+  background: var(--rp-surface);
+  border-right: 1px solid var(--rp-line);
+}
+
+.stTabs [data-baseweb="tab-list"] {
+  gap: 8px;
+  border-bottom: 1px solid var(--rp-line);
+}
+
+.stTabs [data-baseweb="tab"] {
+  border-radius: 10px 10px 0 0;
+  padding: 0.5rem 1rem;
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--rp-line);
+  border-radius: 12px;
+  background: var(--rp-card);
+}

@@ -1,0 +1,47 @@
+fornecedor,categoria,gasto_anual,impacto_financeiro,risco_fornecimento,lead_time,variabilidade_preco,dependencia_fornecedor,criticidade_operacional
+Alpha Sistemas,TI & Cloud,"R$ 2.450.000,00",8.2,6.5,22,6.1,7.4,8.0
+Beta Logistics,Logística,1890000,7.5,5.8,18,5.2,6.0,7.1
+Gamma Química,Matéria-prima,"R$ 3.120.500,50",9.1,7.9,35,7.8,8.5,8.8
+Delta MRO,MRO,420000,4.2,3.1,12,3.5,4.0,3.8
+Epsilon Legal,Serviços profissionais,680000,5.5,2.4,8,2.1,3.2,4.5
+Zeta Metais,Matéria-prima,2750000,8.8,6.9,28,6.5,7.1,7.9
+Eta Packaging,Logística,910000,6.0,4.8,16,4.4,5.1,5.9
+Theta Cloud,TI & Cloud,5100000,9.5,8.4,40,8.2,8.9,9.2
+Iota Facilities,MRO,330000,3.8,2.9,10,2.8,3.4,3.2
+Kappa Agronegócio,Matéria-prima,1980000,7.9,6.2,30,6.0,6.8,7.0
+Lambda Seguros,Serviços profissionais,1250000,6.4,3.5,14,3.0,4.2,5.0
+Mu Telecom,TI & Cloud,3650000,8.6,7.1,26,6.8,7.6,8.1
+Nu Cold Chain,Logística,1420000,6.8,5.4,20,5.0,5.8,6.2
+Xi Plásticos,Matéria-prima,890000,5.9,4.7,19,4.9,5.5,5.7
+Omicron Energy,MRO,760000,5.1,3.8,15,3.6,4.4,4.9
+Pi Analytics,TI & Cloud,980000,6.2,4.1,11,3.9,4.8,5.4
+Rho Freight,Logística,2230000,8.0,6.0,24,5.8,6.4,6.9
+Sigma Foods,Matéria-prima,1540000,7.2,5.6,21,5.4,6.1,6.5
+Tau Consulting,Serviços profissionais,540000,4.6,2.2,7,2.0,2.8,3.6
+Upsilon Steel,Matéria-prima,4100000,9.3,8.0,38,7.5,8.2,8.6
+Phi Robotics,TI & Cloud,1760000,7.6,5.9,17,5.6,6.2,6.8
+Chi Warehousing,Logística,670000,5.3,4.0,13,3.8,4.6,5.1
+Psi Pharma,Matéria-prima,2890000,8.9,7.5,33,7.2,7.9,8.4
+Omega Print,MRO,210000,3.2,2.5,9,2.4,3.0,2.9
+Ares HR,Serviços profissionais,430000,4.0,2.0,6,1.8,2.5,3.1
+Hera Cyber,TI & Cloud,2320000,8.1,6.4,23,6.2,6.9,7.3
+Apollo Rail,Logística,1180000,6.5,5.1,18,4.8,5.4,5.8
+Diana Polímeros,Matéria-prima,950000,6.1,4.9,20,4.7,5.2,5.5
+Eos Utilities,MRO,880000,5.4,3.7,14,3.4,4.1,4.7
+Selene Software,TI & Cloud,640000,5.8,4.3,12,3.7,4.5,5.0
+Helios Ports,Logística,3050000,8.4,6.7,29,6.4,7.0,7.4
+Janus Chemicals,Matéria-prima,1670000,7.4,5.8,22,5.5,6.3,6.6
+Vesta Audit,Serviços profissionais,720000,5.6,2.8,9,2.6,3.5,4.2
+Ceres IoT,TI & Cloud,1340000,7.0,5.2,16,5.0,5.9,6.1
+Pluto Lubricants,MRO,560000,4.8,3.4,13,3.2,3.9,4.4
+Nix Ocean,Logística,2010000,7.8,6.1,25,5.9,6.5,6.8
+Mars Ingredients,Matéria-prima,2210000,8.2,6.6,27,6.3,6.8,7.2
+Venus Legal,Serviços profissionais,610000,5.2,2.6,8,2.4,3.3,4.0
+Jupiter HPC,TI & Cloud,3980000,9.0,7.8,36,7.6,8.1,8.5
+Saturn Cold,Logística,990000,6.3,4.6,17,4.5,5.3,5.6
+Mercury Rare Earth,Matéria-prima,3340000,9.2,8.2,39,7.9,8.4,8.7
+Neptune Office,MRO,290000,3.5,2.7,10,2.6,3.1,3.0
+Terra Mobility,Serviços profissionais,870000,5.7,3.1,11,2.9,3.8,4.6
+Luna Data,TI & Cloud,1120000,6.6,4.9,15,4.6,5.4,5.9
+Sol Railcar,Logística,1780000,7.7,5.7,24,5.6,6.2,6.5
+Aurora Textiles,Matéria-prima,1280000,6.9,5.3,21,5.1,5.8,6.0
